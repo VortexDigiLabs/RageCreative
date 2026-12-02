@@ -88,7 +88,7 @@ export default function AiTechnologySection() {
           </div>
 
           {/* Right Column: Interactive Contrast Matrix */}
-          <div className="lg:col-span-7 bg-[#222222] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl">
+          <div className="lg:col-span-7 bg-[#222222] border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6 shadow-2xl transition-all duration-300 hover:border-[#C8A46B]/90 hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
               <span className="text-xs uppercase tracking-[0.2em] font-mono text-[#A8A296]">
                 Methodology Matrix
@@ -106,13 +106,13 @@ export default function AiTechnologySection() {
                     <span>{item.aspect}</span>
                   </div>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
-                    <div className="bg-black/25 p-3 rounded-lg border border-white/5 text-[#8E8B85]">
+                    <div className="bg-black/25 p-3 rounded-lg border border-white/5 text-[#8E8B85] transition-all duration-300 hover:border-[#C8A46B]/50 hover:shadow-[0_0_16px_rgba(200,164,107,0.2)]">
                       <span className="block text-[10px] uppercase font-mono text-[#66635F] mb-1">
                         Traditional Approach
                       </span>
                       {item.traditional}
                     </div>
-                    <div className="bg-[#C8A46B]/10 p-3 rounded-lg border border-[#C8A46B]/30 text-white font-medium">
+                    <div className="bg-[#C8A46B]/10 p-3 rounded-lg border border-[#C8A46B]/30 text-white font-medium transition-all duration-300 hover:border-[#C8A46B]/85 hover:shadow-[0_0_18px_rgba(200,164,107,0.3)]">
                       <span className="block text-[10px] uppercase font-mono text-[#C8A46B] mb-1 flex items-center gap-1">
                         <Zap className="w-3 h-3" /> The Rage Advantage
                       </span>

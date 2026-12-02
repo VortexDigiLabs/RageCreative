@@ -224,7 +224,7 @@ export default function ContactSection({
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
           {/* Left Column: Direct Leadership Contact Details */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[#181818] text-white p-8 sm:p-10 rounded-3xl border border-white/10 shadow-xl space-y-6">
+            <div className="bg-[#181818] text-white p-8 sm:p-10 rounded-3xl border border-white/10 shadow-xl space-y-6 transition-all duration-300 hover:border-[#C8A46B]/90 hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
               <div className="border-b border-white/10 pb-6">
                 <div className="flex items-center justify-between gap-4">
                   <h3 className="font-serif text-3xl font-normal text-white">
@@ -323,7 +323,7 @@ export default function ContactSection({
             </div>
 
             {/* Turnaround Commitment Card */}
-            <div className="p-6 rounded-2xl bg-[#EDEAE4]/70 border border-[#E0DBD2] flex items-center gap-4">
+            <div className="p-6 rounded-2xl bg-[#EDEAE4]/70 border border-[#E0DBD2] flex items-center gap-4 transition-all duration-300 hover:border-[#C8A46B]/85 hover:shadow-[0_0_24px_rgba(200,164,107,0.28),0_0_0_1px_rgba(200,164,107,0.3)]">
               <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center shrink-0 shadow-sm">
                 <Clock className="w-5 h-5 text-[#C8A46B]" />
               </div>
@@ -340,7 +340,7 @@ export default function ContactSection({
           </div>
 
           {/* Right Column: Two Distinct Pathways + Dedicated Form Views */}
-          <div className="lg:col-span-7 bg-white p-5 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl border border-[#E6E1D8] shadow-sm">
+          <div className="lg:col-span-7 bg-white p-5 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl border border-[#E6E1D8] shadow-sm transition-all duration-300 hover:border-[#C8A46B]/85 hover:shadow-[0_0_28px_rgba(200,164,107,0.32),0_0_0_1px_rgba(200,164,107,0.35)]">
             {/* Two Clear Entry Points (Pathway Switcher) */}
             <div
               role="tablist"

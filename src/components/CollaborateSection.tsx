@@ -64,7 +64,7 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
         </div>
 
         {/* Transparent Revenue & Participation Model */}
-        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-6 sm:p-8 mb-10">
+        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-6 sm:p-8 mb-10 transition-all duration-300 hover:border-[#C8A46B] hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5">
               <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#C8A46B] block mb-2 font-semibold">
@@ -97,7 +97,7 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
         </div>
 
         {/* CTA to Apply */}
-        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 p-8 rounded-2xl bg-gradient-to-r from-[#C8A46B]/20 via-[#262626] to-[#262626] border border-[#C8A46B]/30">
+        <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 p-8 rounded-2xl bg-gradient-to-r from-[#C8A46B]/20 via-[#262626] to-[#262626] border border-[#C8A46B]/30 transition-all duration-300 hover:border-[#C8A46B] hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
           <div>
             <h4 className="font-serif text-2xl sm:text-3xl font-normal text-white mb-2">
               Ready to create work that commands attention?

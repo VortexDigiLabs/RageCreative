@@ -103,7 +103,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         {/* Qualifier & Outcomes 2-Column Split */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-12">
           {/* Who Is It For? (Qualifier Box) */}
-          <div className="lg:col-span-6 bg-white border border-[#E6E1D8] p-6 sm:p-8 rounded-3xl shadow-sm flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-white border border-[#E6E1D8] p-6 sm:p-8 rounded-3xl shadow-sm flex flex-col justify-between transition-all duration-300 hover:border-[#C8A46B]/85 hover:shadow-[0_0_28px_rgba(200,164,107,0.32),0_0_0_1px_rgba(200,164,107,0.35)]">
             <div>
               <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-mono text-[#8C6B37] font-semibold mb-3">
                 <Target className="w-3.5 h-3.5 text-[#C8A46B]" />
@@ -137,7 +137,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
           </div>
 
           {/* Outcomes Section (What You Walk Away With) */}
-          <div className="lg:col-span-6 bg-[#181818] text-white border border-white/10 p-8 sm:p-10 rounded-3xl shadow-xl flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-[#181818] text-white border border-white/10 p-8 sm:p-10 rounded-3xl shadow-xl flex flex-col justify-between transition-all duration-300 hover:border-[#C8A46B]/90 hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
             <div>
               <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-mono text-[#C8A46B] font-semibold mb-3">
                 <Sparkles className="w-3.5 h-3.5" />
@@ -181,7 +181,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Who Is It Designed For Subsection */}
-        <div className="bg-white border border-[#E6E1D8] rounded-3xl p-6 sm:p-8 shadow-sm mb-12">
+        <div className="bg-white border border-[#E6E1D8] rounded-3xl p-6 sm:p-8 shadow-sm mb-12 transition-all duration-300 hover:border-[#C8A46B]/85 hover:shadow-[0_0_28px_rgba(200,164,107,0.32),0_0_0_1px_rgba(200,164,107,0.35)]">
           <div className="max-w-3xl mb-8">
             <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-mono text-[#8C6B37] font-semibold mb-3">
               <Target className="w-3.5 h-3.5 text-[#C8A46B]" />
@@ -210,7 +210,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Final CTA Box */}
-        <div className="bg-[#181818] text-white border border-[#C8A46B]/40 rounded-3xl p-6 sm:p-10 text-center shadow-2xl relative overflow-hidden">
+        <div className="bg-[#181818] text-white border border-[#C8A46B]/40 rounded-3xl p-6 sm:p-10 text-center shadow-2xl relative overflow-hidden transition-all duration-300 hover:border-[#C8A46B] hover:shadow-[0_0_32px_rgba(200,164,107,0.4),inset_0_0_16px_rgba(200,164,107,0.1)]">
           {/* Subtle gold backlight */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C8A46B]/15 rounded-full blur-3xl pointer-events-none" />
 
