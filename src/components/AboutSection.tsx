@@ -11,6 +11,7 @@ interface WorkspaceAtmosphereItem {
   title: string;
   subtitle: string;
   image: string;
+  headlineLines: { text: string; highlight?: boolean }[];
 }
 
 export default function AboutSection({ onStartProject }: AboutSectionProps) {
@@ -43,18 +44,33 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
       title: "Strategy Before Design",
       subtitle: "Every visual system is rooted in rigorous commercial objectives and positioning.",
       image: "/images/strategy-before-design.webp",
+      headlineLines: [
+        { text: "Strategy" },
+        { text: "before", highlight: true },
+        { text: "design." },
+      ],
     },
     {
       id: "curated-teams",
       title: "Curated Specialist Teams",
       subtitle: "Hand-picked agile creative collective assembled specifically around every client brief.",
       image: "/images/curated-specialist-teams.webp",
+      headlineLines: [
+        { text: "Curated" },
+        { text: "specialist" },
+        { text: "teams.", highlight: true },
+      ],
     },
     {
       id: "commercial-momentum",
       title: "Commercial Momentum",
       subtitle: "High-impact creative direction that builds brand authority and drives growth.",
       image: "/images/creating-commercial-momentum.webp",
+      headlineLines: [
+        { text: "Creating" },
+        { text: "commercial" },
+        { text: "momentum.", highlight: true },
+      ],
     },
   ];
 
@@ -151,6 +167,23 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
                 className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 loading="lazy"
               />
+
+              {/* Subtle top-left gradient scrim for crisp headline legibility */}
+              <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-black/10 to-transparent pointer-events-none" />
+
+              {/* Pixel-aligned top-left quadrant headline overlay */}
+              <div className="absolute top-6 left-6 sm:top-7 sm:left-7 z-10 pointer-events-none select-none">
+                <div className="font-sans font-bold text-3xl sm:text-4xl lg:text-[2.25rem] xl:text-[2.6rem] leading-[1.02] tracking-[-0.03em] drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+                  {item.headlineLines.map((line, idx) => (
+                    <span
+                      key={idx}
+                      className={`block ${line.highlight ? "text-[#C8A46B]" : "text-white"}`}
+                    >
+                      {line.text}
+                    </span>
+                  ))}
+                </div>
+              </div>
 
               {/* Hover Pill */}
               <div className="absolute top-4 right-4 z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
