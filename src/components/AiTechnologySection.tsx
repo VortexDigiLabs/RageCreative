@@ -99,18 +99,23 @@ export default function AiTechnologySection() {
                   <div className="text-sm font-semibold text-[#C8A46B] mb-2.5">
                     {item.aspect}
                   </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 text-sm">
-                    <div className="text-[#A8A296] font-light leading-relaxed">
-                      <span className="block text-xs font-medium text-[#8E8B85] mb-1">
-                        Traditional approach
-                      </span>
-                      {item.traditional}
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6 items-start">
+                    <div>
+                      <div className="flex items-center gap-1.5 h-5 text-xs font-medium text-[#8E8B85] mb-1.5">
+                        <span>Traditional approach</span>
+                      </div>
+                      <p className="text-sm font-normal leading-relaxed text-[#B8B2A6]">
+                        {item.traditional}
+                      </p>
                     </div>
-                    <div className="text-white font-normal leading-relaxed md:border-l md:border-[#C8A46B]/25 md:pl-5">
-                      <span className="inline-flex items-center gap-1.5 text-xs font-medium text-[#C8A46B] mb-1">
-                        <Zap className="w-3 h-3" /> The Rage advantage
-                      </span>
-                      <p>{item.rage}</p>
+                    <div className="md:border-l md:border-[#C8A46B]/25 md:pl-6">
+                      <div className="flex items-center gap-1.5 h-5 text-xs font-medium text-[#C8A46B] mb-1.5">
+                        <Zap className="w-3.5 h-3.5 shrink-0" />
+                        <span>The Rage advantage</span>
+                      </div>
+                      <p className="text-sm font-normal leading-relaxed text-white">
+                        {item.rage}
+                      </p>
                     </div>
                   </div>
                 </div>

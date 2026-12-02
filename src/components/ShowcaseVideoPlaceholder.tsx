@@ -1,5 +1,5 @@
 import React, { useState, useRef } from "react";
-import { Play, Pause, Volume2, VolumeX, Maximize2, Film } from "lucide-react";
+import { Play, Pause, Volume2, VolumeX, Maximize2 } from "lucide-react";
 
 interface ShowcaseVideoPlaceholderProps {
   customVideoUrl?: string;
@@ -126,28 +126,7 @@ export default function ShowcaseVideoPlaceholder({
               }`}
             />
 
-            {/* Top Bar: Reel Metadata (Exact match to Image 1) */}
-            <div className="absolute top-3 sm:top-6 left-3 sm:left-6 right-3 sm:right-6 flex items-center justify-between pointer-events-none text-white z-10">
-              <div className="flex items-center gap-2 sm:gap-3">
-                <div className="px-2.5 sm:px-3 py-1 rounded-full bg-black/65 backdrop-blur-md border border-white/15 flex items-center gap-1.5 sm:gap-2">
-                  <Film className="w-3 sm:w-3.5 h-3 sm:h-3.5 text-[#C8A46B]" />
-                  <span className="text-[10px] sm:text-[11px] font-mono uppercase tracking-[0.18em] text-[#F8F7F5]">
-                    Studio Reel 2026
-                  </span>
-                </div>
-                <span className="hidden md:inline-block text-[11px] font-mono uppercase tracking-wider text-white/70">
-                  Fashion Editorial &amp; Digital Production
-                </span>
-              </div>
-
-              <div className="flex items-center gap-2">
-                <span className="text-[9px] sm:text-[10px] font-mono uppercase tracking-[0.2em] px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full bg-black/55 backdrop-blur-xs border border-white/15 text-[#C8A46B]">
-                  16:9 Ultra HD
-                </span>
-              </div>
-            </div>
-
-            {/* Center Play Button Overlay (Exact match to Image 1) */}
+            {/* Center Play Button Overlay */}
             {!isPlaying && (
               <div className="absolute inset-0 flex flex-col items-center justify-center text-white z-10 p-4 sm:p-6 text-center pointer-events-none">
                 <div className="w-14 h-14 sm:w-20 sm:h-20 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/40 text-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition-all duration-300 mb-3 sm:mb-4">
