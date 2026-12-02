@@ -157,7 +157,11 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                           });
                         }
                       }}
-                      className="lg:col-span-5 h-[290px] sm:h-[340px] md:h-[360px] rounded-2xl overflow-hidden relative border border-[#E6E1D8] bg-[#080808] shadow-sm group cursor-pointer cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-[#C8A46B]"
+                      className={`lg:col-span-5 ${
+                        service.id === "marketing"
+                          ? "aspect-[3/2]"
+                          : "h-[290px] sm:h-[340px] md:h-[360px]"
+                      } rounded-2xl overflow-hidden relative border border-[#E6E1D8] bg-[#080808] shadow-sm group cursor-pointer cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-[#C8A46B]`}
                     >
                       {service.video ? (
                         <video
