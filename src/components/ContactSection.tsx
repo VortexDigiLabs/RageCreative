@@ -201,10 +201,10 @@ export default function ContactSection({
   };
 
   return (
-    <section id="contact" className="py-14 md:py-20 bg-[#F8F7F5] border-t border-[#E6E1D8]">
+    <section id="contact" className="py-10 md:py-12 bg-[#F8F7F5] border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Top Headline */}
-        <div className="mb-10 md:mb-12">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.01em] mb-4">
             Let's Start{" "}
             <span className="italic font-light">A Conversation.</span>
@@ -892,7 +892,7 @@ export default function ContactSection({
         </div>
 
         {/* Final CTA Banner */}
-        <div className="mt-12 md:mt-16 text-center border-t border-[#E6E1D8] pt-10">
+        <div className="mt-8 md:mt-10 text-center border-t border-[#E6E1D8] pt-8">
           <h3 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#181818] mb-4">
             Ready To Build Something{" "}
             <span className="italic font-light">Worth Remembering?</span>

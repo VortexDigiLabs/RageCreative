@@ -3,9 +3,9 @@ import { PROCESS_STEPS } from "@/lib/rageData";
 
 export default function ProcessSection() {
   return (
-    <section className="py-14 md:py-20 bg-[#F8F7F5] border-t border-[#E6E1D8]">
+    <section className="py-10 md:py-12 bg-[#F8F7F5] border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <div className="mb-10 md:mb-12">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.35rem] xl:text-[2.85rem] font-normal text-[#181818] leading-[1.08] tracking-tight mb-4">
             Strategy Before Design.{" "}
             <span className="italic font-light">Execution Without Compromise.</span>

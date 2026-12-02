@@ -4,9 +4,9 @@ import { Quote } from "lucide-react";
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-14 md:py-20 bg-[#EDEAE4]/40 border-t border-[#E6E1D8]">
+    <section className="py-10 md:py-12 bg-[#EDEAE4]/40 border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
-        <div className="mb-10">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-2xl sm:text-3xl lg:text-[2.05rem] xl:text-[2.45rem] font-normal text-[#181818] leading-[1.1] tracking-tight">
             Endorsements from founders, directors, and collaborative partners.
           </h2>

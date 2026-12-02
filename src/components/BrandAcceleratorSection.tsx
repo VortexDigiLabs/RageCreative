@@ -10,11 +10,11 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
   return (
     <section
       id="brand-accelerator"
-      className="py-14 md:py-20 bg-[#EDEAE4]/50 border-t border-[#E6E1D8] relative"
+      className="py-10 md:py-12 bg-[#EDEAE4]/50 border-t border-[#E6E1D8] relative"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Header */}
-        <div className="text-center max-w-5xl mx-auto mb-10 md:mb-12">
+        <div className="text-center max-w-5xl mx-auto mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             {BRAND_ACCELERATOR.tagline}
           </h2>
@@ -36,7 +36,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* 11 Step Deliverables Grid */}
-        <div className="mb-12">
+        <div className="mb-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6 pb-4 border-b border-[#D9D3C8]">
             <h3 className="font-serif text-2xl sm:text-4xl text-[#181818] font-normal">
               Everything Delivered in 1 Focused Week
@@ -69,7 +69,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Unified Qualifier & Outcomes 2-Column Split (merged duplicate "Who Is It For?" boxes) */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-8">
           {/* Who Is It For? (Unified Qualifier Box) */}
           <div className="lg:col-span-6 bg-white border border-[#E6E1D8] p-6 sm:p-8 rounded-3xl shadow-sm flex flex-col justify-between transition-[border-color,box-shadow] duration-200 hover:border-[#C8A46B]/85 hover:shadow-[0_0_28px_rgba(200,164,107,0.32),0_0_0_1px_rgba(200,164,107,0.35)]">
             <div>

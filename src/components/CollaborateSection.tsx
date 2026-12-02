@@ -15,14 +15,14 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
   ];
 
   return (
-    <section id="collaborate" className="py-14 md:py-20 bg-[#181818] text-white relative overflow-hidden">
+    <section id="collaborate" className="py-10 md:py-12 bg-[#181818] text-white relative overflow-hidden">
       {/* Background ambient lighting */}
       <div className="absolute top-1/3 -right-20 w-96 h-96 bg-[#C8A46B]/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-20 -left-20 w-96 h-96 bg-white/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Editorial Header */}
-        <div className="mb-10 md:mb-12">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal leading-[1.08] tracking-[-0.02em] mb-4">
             Great Brands{" "}
             <span className="italic font-light text-[#C8A46B]">Aren't Built Alone.</span>
@@ -34,7 +34,7 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
         </div>
 
         {/* Why Collaborate Benefits 4-grid (warm cream hover-flip) */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-7">
           {COLLABORATIVE_ECOSYSTEM.whyCollaborate.map((item, i) => (
             <div
               key={i}
@@ -56,7 +56,7 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
         </div>
 
         {/* Transparent Revenue & Participation Model */}
-        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-6 sm:p-8 mb-10 transition-[border-color,box-shadow] duration-200 hover:border-[#C8A46B] hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
+        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-6 sm:p-7 mb-7 transition-[border-color,box-shadow] duration-200 hover:border-[#C8A46B] hover:shadow-[0_0_28px_rgba(200,164,107,0.35),inset_0_0_12px_rgba(200,164,107,0.08)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5">
               <h3 className="font-serif text-3xl sm:text-4xl text-white font-normal leading-tight mb-3">

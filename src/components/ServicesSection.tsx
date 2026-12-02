@@ -47,10 +47,10 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
   }, [lightboxImage]);
 
   return (
-    <section id="services" className="py-14 md:py-20 border-t border-[#E6E1D8] bg-[#F8F7F5]">
+    <section id="services" className="py-10 md:py-12 border-t border-[#E6E1D8] bg-[#F8F7F5]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Header */}
-        <div className="mb-10 md:mb-12">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.5rem] xl:text-[3rem] font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Everything Your Brand Needs.{" "}
             <span className="italic font-light">One Creative Partner.</span>

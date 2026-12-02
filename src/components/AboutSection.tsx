@@ -98,10 +98,10 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
   ];
 
   return (
-    <section id="about" className="py-14 md:py-20 bg-[#F8F7F5] border-t border-[#E6E1D8]">
+    <section id="about" className="py-10 md:py-12 bg-[#F8F7F5] border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Header */}
-        <div className="mb-10 md:mb-12">
+        <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Creativity is Changing.{" "}
             <span className="italic font-light">So Are We.</span>
@@ -114,7 +114,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
         </div>
 
         {/* 4 Editorial Pillars Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6 mb-8">
           {pillars.map((pillar, i) => (
             <div
               key={i}
@@ -136,7 +136,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
         </div>
 
         {/* Studio Workspace / Collaboration Atmosphere Strip */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 rounded-2xl overflow-hidden mb-10">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 rounded-2xl overflow-hidden mb-8">
           {atmosphereItems.map((item) => (
             <div
               key={item.id}
