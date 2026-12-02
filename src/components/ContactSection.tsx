@@ -207,7 +207,7 @@ export default function ContactSection({
         <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.01em] mb-4">
             Let's Start{" "}
-            <span className="italic font-light">A Conversation.</span>
+            <span className="italic font-light text-[#C8A46B]">A Conversation.</span>
           </h2>
 
           <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-[65ch]">
@@ -895,7 +895,7 @@ export default function ContactSection({
         <div className="mt-8 md:mt-10 text-center border-t border-[#E6E1D8] pt-8">
           <h3 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#181818] mb-4">
             Ready To Build Something{" "}
-            <span className="italic font-light">Worth Remembering?</span>
+            <span className="italic font-light text-[#C8A46B]">Worth Remembering?</span>
           </h3>
           <p className="text-base sm:text-lg text-[#66635F] max-w-xl mx-auto mb-8 font-light">
             Whether you're launching a new business, refreshing an existing brand or looking for a

@@ -53,7 +53,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
         <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.5rem] xl:text-[3rem] font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Everything Your Brand Needs.{" "}
-            <span className="italic font-light">One Creative Partner.</span>
+            <span className="italic font-light text-[#C8A46B]">One Creative Partner.</span>
           </h2>
           <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-[65ch]">
             From strategic branding and content production to custom digital platforms,

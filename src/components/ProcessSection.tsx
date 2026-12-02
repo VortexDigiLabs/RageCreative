@@ -8,7 +8,7 @@ export default function ProcessSection() {
         <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.35rem] xl:text-[2.85rem] font-normal text-[#181818] leading-[1.08] tracking-tight mb-4">
             Strategy Before Design.{" "}
-            <span className="italic font-light">Execution Without Compromise.</span>
+            <span className="italic font-light text-[#C8A46B]">Execution Without Compromise.</span>
           </h2>
 
           <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-[65ch]">

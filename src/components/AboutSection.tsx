@@ -104,7 +104,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
         <div className="mb-6 md:mb-8">
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Creativity is Changing.{" "}
-            <span className="italic font-light">So Are We.</span>
+            <span className="italic font-light text-[#C8A46B]">So Are We.</span>
           </h2>
 
           <p className="text-base sm:text-lg text-[#3A3836] font-light leading-relaxed max-w-[65ch]">
@@ -192,7 +192,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
           <div className="flex justify-center mb-6">
             <RageLogo size="md" color="#181818" />
           </div>
-          <p className="font-serif text-3xl sm:text-4xl text-[#181818] italic font-light mb-6">
+          <p className="font-serif text-3xl sm:text-4xl text-[#C8A46B] italic font-light mb-6">
             “Let's Build Something Worth Remembering.”
           </p>
           <button
