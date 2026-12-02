@@ -123,21 +123,21 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
           {pillars.map((pillar, i) => (
             <div
               key={i}
-              className="bg-white p-6 sm:p-7 rounded-2xl border border-[#E6E1D8] flex flex-col justify-between shadow-sm hover:border-[#D9D3C8] transition-colors"
+              className="group bg-white hover:bg-[#181818] p-6 sm:p-7 rounded-2xl border border-[#E6E1D8] hover:border-[#C8A46B]/60 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] flex items-center justify-center mb-4">
+                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] group-hover:bg-white/10 flex items-center justify-center mb-4 transition-colors duration-300">
                   {pillar.icon}
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] font-normal mb-3">
+                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] group-hover:text-white font-normal mb-3 transition-colors duration-300">
                   {pillar.title}
                 </h3>
-                <p className="text-sm sm:text-base text-[#66635F] leading-relaxed font-light">
+                <p className="text-sm sm:text-base text-[#66635F] group-hover:text-[#EAE6DF]/90 leading-relaxed font-light transition-colors duration-300">
                   {pillar.copy}
                 </p>
               </div>
 
-              <div className="mt-6 pt-3.5 border-t border-[#F0ECE4] text-[11px] font-mono uppercase tracking-widest text-[#736E67]">
+              <div className="mt-6 pt-3.5 border-t border-[#F0ECE4] group-hover:border-white/10 text-[11px] font-mono uppercase tracking-widest text-[#736E67] group-hover:text-[#C8A46B] transition-colors duration-300">
                 Pillar 0{i + 1}
               </div>
             </div>
