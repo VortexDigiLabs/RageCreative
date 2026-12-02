@@ -111,21 +111,21 @@ export default function ContactSection({
   };
 
   return (
-    <section id="contact" className="py-24 md:py-36 bg-[#F8F7F5] border-t border-[#E6E1D8]">
+    <section id="contact" className="py-14 md:py-20 bg-[#F8F7F5] border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Top Headline */}
-        <div className="max-w-3xl mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-4">
+        <div className="mb-10 md:mb-12">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
             <span>Connect With The Studio</span>
           </div>
 
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#181818] leading-[1.1] tracking-[-0.01em] mb-4">
-            Let's Start <br />
+          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.01em] mb-4">
+            Let's Start{" "}
             <span className="italic font-light">A Conversation.</span>
           </h2>
 
-          <p className="text-sm sm:text-base text-[#66635F] leading-relaxed font-light">
+          <p className="text-sm sm:text-base text-[#66635F] leading-relaxed font-light max-w-3xl">
             Whether you're launching a new brand, preparing to accelerate with our R4,000 package, or
             seeking a long-term production partner, we'd love to hear your story.
           </p>
@@ -467,9 +467,9 @@ export default function ContactSection({
         </div>
 
         {/* Final CTA Banner */}
-        <div className="mt-20 md:mt-28 text-center border-t border-[#E6E1D8] pt-16">
-          <h3 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] mb-6">
-            Ready To Build Something <br />
+        <div className="mt-12 md:mt-16 text-center border-t border-[#E6E1D8] pt-10">
+          <h3 className="font-serif text-3xl sm:text-4xl md:text-5xl font-normal text-[#181818] mb-4">
+            Ready To Build Something{" "}
             <span className="italic font-light">Worth Remembering?</span>
           </h3>
           <p className="text-base sm:text-lg text-[#66635F] max-w-xl mx-auto mb-8 font-light">

@@ -35,25 +35,28 @@ export default function AiTechnologySection() {
   };
 
   return (
-    <section id="ai-studio" className="py-24 md:py-32 bg-[#181818] text-[#F8F7F5] relative overflow-hidden">
+    <section id="ai-studio" className="py-14 md:py-20 bg-[#181818] text-[#F8F7F5] relative overflow-hidden">
       {/* Subtle ambient lighting */}
       <div className="absolute top-0 right-1/4 w-96 h-96 bg-[#C8A46B]/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-1/4 w-80 h-80 bg-white/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        {/* Full-Width Single-Line Section Header */}
+        <div className="mb-8 md:mb-10">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#C8A46B] mb-3">
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>The Intelligent Frontier</span>
+          </div>
+
+          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-normal leading-[1.08] tracking-tight">
+            Human Creativity.{" "}
+            <span className="italic font-light text-[#C8A46B]">Intelligent Technology.</span>
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           {/* Left Column: Philosophical Editorial */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#C8A46B]">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>The Intelligent Frontier</span>
-            </div>
-
-            <h2 className="font-serif text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.08] tracking-tight">
-              Human Creativity. <br />
-              <span className="italic font-light text-[#C8A46B]">Intelligent Technology.</span>
-            </h2>
-
+          <div className="lg:col-span-5 space-y-5">
             <p className="text-base sm:text-lg text-[#EDEAE4]/90 font-light leading-relaxed">
               We don't use technology to replace creativity. We use it to empower exceptional lifelike creatives.
             </p>

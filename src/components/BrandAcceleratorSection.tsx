@@ -20,21 +20,21 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
   return (
     <section
       id="brand-accelerator"
-      className="py-24 md:py-36 bg-[#EDEAE4]/50 border-t border-[#E6E1D8] relative"
+      className="py-14 md:py-20 bg-[#EDEAE4]/50 border-t border-[#E6E1D8] relative"
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Header */}
-        <div className="text-center max-w-4xl mx-auto mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#C8A46B]/40 bg-white text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-6 shadow-sm">
+        <div className="text-center max-w-5xl mx-auto mb-10 md:mb-12">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#C8A46B]/40 bg-white text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-4 shadow-sm">
             <Sparkles className="w-3.5 h-3.5 text-[#C8A46B]" />
             <span>{BRAND_ACCELERATOR.header}</span>
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-[#181818] leading-[1.05] tracking-[-0.02em] mb-6">
+          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             {BRAND_ACCELERATOR.tagline}
           </h2>
 
-          <p className="text-base sm:text-lg md:text-xl text-[#3A3836] font-light leading-relaxed max-w-3xl mx-auto mb-8 font-sans">
+          <p className="text-base sm:text-lg text-[#3A3836] font-light leading-relaxed max-w-3xl mx-auto mb-6 font-sans">
             {BRAND_ACCELERATOR.intro}
           </p>
 
@@ -53,7 +53,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* 11 Step Deliverables Grid */}
-        <div className="mb-20">
+        <div className="mb-12">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 pb-4 border-b border-[#D9D3C8]">
             <div>
               <span className="text-[11px] uppercase tracking-[0.2em] font-mono text-[#8C6B37] font-semibold block mb-1">
@@ -101,9 +101,9 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Qualifier & Outcomes 2-Column Split */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-12">
           {/* Who Is It For? (Qualifier Box) */}
-          <div className="lg:col-span-6 bg-white border border-[#E6E1D8] p-8 sm:p-10 rounded-3xl shadow-sm flex flex-col justify-between">
+          <div className="lg:col-span-6 bg-white border border-[#E6E1D8] p-6 sm:p-8 rounded-3xl shadow-sm flex flex-col justify-between">
             <div>
               <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-mono text-[#8C6B37] font-semibold mb-3">
                 <Target className="w-3.5 h-3.5 text-[#C8A46B]" />
@@ -181,7 +181,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Who Is It Designed For Subsection */}
-        <div className="bg-white border border-[#E6E1D8] rounded-3xl p-8 sm:p-10 md:p-12 shadow-sm mb-20">
+        <div className="bg-white border border-[#E6E1D8] rounded-3xl p-6 sm:p-8 shadow-sm mb-12">
           <div className="max-w-3xl mb-8">
             <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] font-mono text-[#8C6B37] font-semibold mb-3">
               <Target className="w-3.5 h-3.5 text-[#C8A46B]" />
@@ -210,7 +210,7 @@ export default function BrandAcceleratorSection({ onBookPackage }: BrandAccelera
         </div>
 
         {/* Final CTA Box */}
-        <div className="bg-[#181818] text-white border border-[#C8A46B]/40 rounded-3xl p-8 sm:p-14 text-center shadow-2xl relative overflow-hidden">
+        <div className="bg-[#181818] text-white border border-[#C8A46B]/40 rounded-3xl p-6 sm:p-10 text-center shadow-2xl relative overflow-hidden">
           {/* Subtle gold backlight */}
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C8A46B]/15 rounded-full blur-3xl pointer-events-none" />
 

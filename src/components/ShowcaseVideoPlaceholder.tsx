@@ -81,7 +81,7 @@ export default function ShowcaseVideoPlaceholder({
   return (
     <section
       id="studio-showcase"
-      className="py-12 sm:py-16 md:py-24 bg-[#F8F7F5] relative overflow-hidden"
+      className="py-8 sm:py-10 md:py-14 bg-[#F8F7F5] relative overflow-hidden"
     >
       {/* Symmetrical container matching navigation and rest of page */}
       <div className="max-w-7xl mx-auto px-5 sm:px-8 md:px-12">

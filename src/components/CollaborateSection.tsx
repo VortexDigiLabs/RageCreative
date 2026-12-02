@@ -15,48 +15,48 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
   ];
 
   return (
-    <section id="collaborate" className="py-24 md:py-36 bg-[#181818] text-white relative overflow-hidden">
+    <section id="collaborate" className="py-14 md:py-20 bg-[#181818] text-white relative overflow-hidden">
       {/* Background ambient lighting */}
       <div className="absolute top-1/3 -right-20 w-96 h-96 bg-[#C8A46B]/15 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute -bottom-20 -left-20 w-96 h-96 bg-white/5 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
         {/* Editorial Header */}
-        <div className="max-w-3xl mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#C8A46B] mb-4">
+        <div className="mb-10 md:mb-12">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#C8A46B] mb-3">
             <Sparkles className="w-3.5 h-3.5" />
             <span>The Creative Collective</span>
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal leading-[1.05] tracking-[-0.02em] mb-6">
-            Great Brands <br />
+          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal leading-[1.08] tracking-[-0.02em] mb-4">
+            Great Brands{" "}
             <span className="italic font-light text-[#C8A46B]">Aren't Built Alone.</span>
           </h2>
 
-          <p className="text-lg sm:text-xl text-[#EDEAE4]/80 font-light leading-relaxed">
+          <p className="text-base sm:text-lg text-[#EDEAE4]/80 font-light leading-relaxed max-w-3xl">
             {COLLABORATIVE_ECOSYSTEM.subheading}
           </p>
         </div>
 
         {/* Why Collaborate Benefits 4-grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-10">
           {COLLABORATIVE_ECOSYSTEM.whyCollaborate.map((item, i) => (
             <div
               key={i}
-              className="bg-[#222222] border border-white/10 p-6 sm:p-8 rounded-2xl flex flex-col justify-between hover:border-[#C8A46B]/50 transition-colors"
+              className="bg-[#222222] border border-white/10 p-5 sm:p-6 rounded-2xl flex flex-col justify-between hover:border-[#C8A46B]/50 transition-colors"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center mb-5">
+                <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center mb-4">
                   {benefitIcons[i]}
                 </div>
-                <h3 className="font-serif text-2xl font-normal text-white mb-3">
+                <h3 className="font-serif text-2xl font-normal text-white mb-2.5">
                   {item.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-[#A8A296] leading-relaxed font-light">
                   {item.desc}
                 </p>
               </div>
-              <span className="text-[10px] font-mono text-[#C8A46B] mt-6 block uppercase tracking-widest">
+              <span className="text-[10px] font-mono text-[#C8A46B] mt-5 block uppercase tracking-widest">
                 Advantage 0{i + 1}
               </span>
             </div>
@@ -64,7 +64,7 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
         </div>
 
         {/* Transparent Revenue & Participation Model */}
-        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-8 sm:p-12 mb-16">
+        <div className="bg-[#242424] border border-[#C8A46B]/40 rounded-2xl p-6 sm:p-8 mb-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-5">
               <span className="text-[10px] uppercase tracking-[0.2em] font-mono text-[#C8A46B] block mb-2 font-semibold">

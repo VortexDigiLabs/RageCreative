@@ -82,38 +82,38 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
   ];
 
   return (
-    <section id="about" className="py-24 md:py-36 bg-[#F8F7F5] border-t border-[#E6E1D8]">
+    <section id="about" className="py-14 md:py-20 bg-[#F8F7F5] border-t border-[#E6E1D8]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Header */}
-        <div className="max-w-4xl mb-20">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-4">
+        <div className="mb-10 md:mb-12">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
             <span>Studio Philosophy</span>
           </div>
 
-          <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-[#181818] leading-[1.05] tracking-[-0.02em] mb-8">
-            Creativity is Changing. <br />
+          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-5">
+            Creativity is Changing.{" "}
             <span className="italic font-light">So Are We.</span>
           </h2>
 
-          <p className="text-lg sm:text-xl md:text-2xl text-[#3A3836] font-light leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl text-[#3A3836] font-light leading-relaxed max-w-4xl">
             Rage Creative is founded on a singular conviction: when world-class creative specialists
             collaborate seamlessly and leverage intelligent technology, client results are multiplied.
           </p>
         </div>
 
         {/* 4 Editorial Pillars Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 mb-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mb-12">
           {pillars.map((pillar, i) => (
             <div
               key={i}
-              className="bg-white p-8 sm:p-10 rounded-2xl border border-[#E6E1D8] flex flex-col justify-between shadow-sm hover:border-[#D9D3C8] transition-colors"
+              className="bg-white p-6 sm:p-7 rounded-2xl border border-[#E6E1D8] flex flex-col justify-between shadow-sm hover:border-[#D9D3C8] transition-colors"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] flex items-center justify-center mb-6">
+                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] flex items-center justify-center mb-4">
                   {pillar.icon}
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] font-normal mb-4">
+                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] font-normal mb-3">
                   {pillar.title}
                 </h3>
                 <p className="text-sm sm:text-base text-[#66635F] leading-relaxed font-light">
@@ -121,7 +121,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
                 </p>
               </div>
 
-              <div className="mt-8 pt-4 border-t border-[#F0ECE4] text-[11px] font-mono uppercase tracking-widest text-[#736E67]">
+              <div className="mt-6 pt-3.5 border-t border-[#F0ECE4] text-[11px] font-mono uppercase tracking-widest text-[#736E67]">
                 Pillar 0{i + 1}
               </div>
             </div>
@@ -129,7 +129,7 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
         </div>
 
         {/* Studio Workspace / Collaboration Atmosphere Strip */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 rounded-2xl overflow-hidden mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 rounded-2xl overflow-hidden mb-10">
           {atmosphereItems.map((item) => (
             <div
               key={item.id}

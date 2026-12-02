@@ -46,19 +46,19 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
   }, [lightboxImage]);
 
   return (
-    <section id="services" className="py-24 md:py-32 border-t border-[#E6E1D8] bg-[#F8F7F5]">
+    <section id="services" className="py-14 md:py-20 border-t border-[#E6E1D8] bg-[#F8F7F5]">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Header */}
-        <div className="max-w-3xl mb-16 md:mb-20">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-4">
+        <div className="mb-10 md:mb-12">
+          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
             <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
             <span>The Five Pillars</span>
           </div>
-          <h2 className="font-serif text-4xl sm:text-6xl md:text-7xl font-normal text-[#181818] leading-[1.05] tracking-[-0.02em] mb-6">
-            Everything Your Brand Needs. <br />
+          <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.5rem] xl:text-[3rem] font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
+            Everything Your Brand Needs.{" "}
             <span className="italic font-light">One Creative Partner.</span>
           </h2>
-          <p className="text-base sm:text-lg md:text-xl text-[#66635F] leading-relaxed font-light">
+          <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-3xl">
             From strategic branding and high-calibre content production to custom digital platforms,
             data-driven marketing and AI-powered creative solutions.
           </p>
