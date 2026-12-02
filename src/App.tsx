@@ -19,6 +19,7 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import ProjectBookingModal from "@/components/modals/ProjectBookingModal";
+import DiscoveryCallModal from "@/components/modals/DiscoveryCallModal";
 import CollaboratorModal from "@/components/modals/CollaboratorModal";
 import ProjectCaseStudyModal from "@/components/modals/ProjectCaseStudyModal";
 import { ServiceItem, ProjectItem } from "@/lib/rageData";
@@ -33,6 +34,7 @@ export default function App() {
 
   // Modal states
   const [bookingModalOpen, setBookingModalOpen] = useState<boolean>(false);
+  const [discoveryModalOpen, setDiscoveryModalOpen] = useState<boolean>(false);
   const [collaboratorModalOpen, setCollaboratorModalOpen] = useState<boolean>(false);
   const [selectedCaseStudy, setSelectedCaseStudy] = useState<ProjectItem | null>(null);
   const [initialBookingService, setInitialBookingService] = useState<string | undefined>();
@@ -86,6 +88,10 @@ export default function App() {
     setBookingModalOpen(true);
   };
 
+  const openDiscoveryCall = () => {
+    setDiscoveryModalOpen(true);
+  };
+
   const openCollaborator = () => {
     setCollaboratorModalOpen(true);
   };
@@ -125,7 +131,7 @@ export default function App() {
         {/* 1. Home / Hero Section with 3D Media Cylinder & 30% Bokeh & Start/Stop Controls */}
         <Hero
           onStartProject={() => openBooking()}
-          onBookCall={() => openBooking("Discovery Call")}
+          onBookCall={openDiscoveryCall}
           onViewWork={() => handleNavigate(SHOW_PORTFOLIO ? "portfolio" : "services")}
           onBecomeCollaborator={openCollaborator}
         />
@@ -178,6 +184,11 @@ export default function App() {
         isOpen={bookingModalOpen}
         onClose={() => setBookingModalOpen(false)}
         initialService={initialBookingService}
+      />
+
+      <DiscoveryCallModal
+        isOpen={discoveryModalOpen}
+        onClose={() => setDiscoveryModalOpen(false)}
       />
 
       <CollaboratorModal
