@@ -43,20 +43,20 @@ export default function CollaborateSection({ onOpenCollaborator }: CollaborateSe
           {COLLABORATIVE_ECOSYSTEM.whyCollaborate.map((item, i) => (
             <div
               key={i}
-              className="bg-[#222222] border border-white/10 p-5 sm:p-6 rounded-2xl flex flex-col justify-between hover:border-[#C8A46B]/50 transition-colors"
+              className="group bg-[#222222] hover:bg-[#F8F7F5] border border-white/10 hover:border-[#C8A46B]/60 p-5 sm:p-6 rounded-2xl flex flex-col justify-between transition-all duration-300 shadow-sm hover:shadow-xl"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center mb-4">
+                <div className="w-10 h-10 rounded-full bg-white/5 group-hover:bg-[#EDEAE4] flex items-center justify-center mb-4 transition-colors duration-300">
                   {benefitIcons[i]}
                 </div>
-                <h3 className="font-serif text-2xl font-normal text-white mb-2.5">
+                <h3 className="font-serif text-2xl font-normal text-white group-hover:text-[#181818] mb-2.5 transition-colors duration-300">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8A296] leading-relaxed font-light">
+                <p className="text-xs sm:text-sm text-[#A8A296] group-hover:text-[#66635F] leading-relaxed font-light transition-colors duration-300">
                   {item.desc}
                 </p>
               </div>
-              <span className="text-[10px] font-mono text-[#C8A46B] mt-5 block uppercase tracking-widest">
+              <span className="text-[10px] font-mono text-[#C8A46B] group-hover:text-[#8C6B37] mt-5 block uppercase tracking-widest transition-colors duration-300">
                 Advantage 0{i + 1}
               </span>
             </div>
