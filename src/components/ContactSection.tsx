@@ -205,18 +205,13 @@ export default function ContactSection({
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Top Headline */}
         <div className="mb-10 md:mb-12">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
-            <span>Connect With The Studio</span>
-          </div>
-
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.01em] mb-4">
             Let's Start{" "}
             <span className="italic font-light">A Conversation.</span>
           </h2>
 
-          <p className="text-sm sm:text-base text-[#66635F] leading-relaxed font-light max-w-3xl">
-            Choose how you'd like to connect — submit a detailed project brief or book a quick
+          <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-[65ch]">
+            Choose how you'd like to connect: submit a detailed project brief or book a quick
             introductory discovery call directly with our studio.
           </p>
         </div>
@@ -496,17 +491,12 @@ export default function ContactSection({
                 ) : (
                   <form onSubmit={handleProjectSubmit} className="space-y-5">
                     <div className="pb-2">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                        <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#181818]">
-                          Start Your Project Brief
-                        </h3>
-                        <span className="text-[10px] font-mono uppercase tracking-wider text-[#8C6B37] px-2.5 py-1 rounded-full bg-[#EDEAE4] self-start sm:self-auto">
-                          to: {RAGE_BRAND.businessEmail}
-                        </span>
-                      </div>
-                      <p className="text-xs text-[#736E67] mt-1 font-light">
-                        Share your project scope, budget, timeline, and goals so we can prepare a
-                        tailored studio response.
+                      <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#181818]">
+                        Start Your Project Brief
+                      </h3>
+                      <p className="text-sm text-[#66635F] mt-1 font-light">
+                        Share your project scope, budget, timeline, and goals. Sent directly to{" "}
+                        <span className="font-medium text-[#181818]">{RAGE_BRAND.businessEmail}</span>.
                       </p>
                     </div>
 
@@ -771,17 +761,12 @@ export default function ContactSection({
                 ) : (
                   <form onSubmit={handleCallSubmit} className="space-y-5">
                     <div className="pb-2">
-                      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                        <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#181818]">
-                          Book a Discovery Call
-                        </h3>
-                        <span className="text-[10px] font-mono uppercase tracking-wider text-[#8C6B37] px-2.5 py-1 rounded-full bg-[#EDEAE4] self-start sm:self-auto">
-                          15-Min Intro Call
-                        </span>
-                      </div>
-                      <p className="text-xs text-[#736E67] mt-1 font-light">
-                        Just the essentials — leave your contact details and preferred time and
-                        Gareth Ellis will confirm your introductory call.
+                      <h3 className="font-serif text-2xl sm:text-3xl font-normal text-[#181818]">
+                        Book a Discovery Call
+                      </h3>
+                      <p className="text-sm text-[#66635F] mt-1 font-light">
+                        A quick 15-minute introductory call with Gareth Ellis. Leave your contact
+                        details and preferred time below.
                       </p>
                     </div>
 

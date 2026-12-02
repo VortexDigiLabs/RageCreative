@@ -102,19 +102,14 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Editorial Header */}
         <div className="mb-10 md:mb-12">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
-            <span>Studio Philosophy</span>
-          </div>
-
-          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-5">
+          <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Creativity is Changing.{" "}
             <span className="italic font-light">So Are We.</span>
           </h2>
 
-          <p className="text-base sm:text-lg md:text-xl text-[#3A3836] font-light leading-relaxed max-w-4xl">
+          <p className="text-base sm:text-lg text-[#3A3836] font-light leading-relaxed max-w-[65ch]">
             Rage Creative is founded on a singular conviction: when world-class creative specialists
-            collaborate seamlessly and leverage intelligent technology, client results are multiplied.
+            collaborate and leverage intelligent technology, client results are multiplied.
           </p>
         </div>
 
@@ -123,22 +118,18 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
           {pillars.map((pillar, i) => (
             <div
               key={i}
-              className="group bg-white hover:bg-[#181818] p-6 sm:p-7 rounded-2xl border border-[#E6E1D8] hover:border-[#C8A46B]/60 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300"
+              className="group bg-white hover:bg-[#181818] p-6 sm:p-7 rounded-2xl border border-[#E6E1D8] hover:border-[#C8A46B]/60 flex flex-col justify-between shadow-sm hover:shadow-xl transition-[background-color,border-color,box-shadow] duration-200"
             >
               <div>
-                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] group-hover:bg-white/10 flex items-center justify-center mb-4 transition-colors duration-300">
+                <div className="w-10 h-10 rounded-full bg-[#EDEAE4] group-hover:bg-white/10 flex items-center justify-center mb-4 transition-colors duration-200">
                   {pillar.icon}
                 </div>
-                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] group-hover:text-white font-normal mb-3 transition-colors duration-300">
+                <h3 className="font-serif text-2xl sm:text-3xl text-[#181818] group-hover:text-white font-normal mb-3 transition-colors duration-200">
                   {pillar.title}
                 </h3>
-                <p className="text-sm sm:text-base text-[#66635F] group-hover:text-[#EAE6DF]/90 leading-relaxed font-light transition-colors duration-300">
+                <p className="text-sm sm:text-base text-[#66635F] group-hover:text-[#EAE6DF]/90 leading-relaxed font-light transition-colors duration-200">
                   {pillar.copy}
                 </p>
-              </div>
-
-              <div className="mt-6 pt-3.5 border-t border-[#F0ECE4] group-hover:border-white/10 text-[11px] font-mono uppercase tracking-widest text-[#736E67] group-hover:text-[#C8A46B] transition-colors duration-300">
-                Pillar 0{i + 1}
               </div>
             </div>
           ))}

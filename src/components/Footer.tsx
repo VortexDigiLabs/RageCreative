@@ -60,15 +60,15 @@ export default function Footer({
               </a>
             </div>
 
-            <div className="text-xs font-mono text-[#C8A46B]">
-              South Africa &amp; Global with Collaborative Reach
+            <div className="text-sm text-[#C8A46B]">
+              South Africa &amp; Global Collaborative Reach
             </div>
           </div>
 
-          {/* Disciplines Column - The 5 Pillars */}
+          {/* Disciplines Column */}
           <div className="md:col-span-3 space-y-4">
-            <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#C8A46B] block font-semibold">
-              The Five Pillars
+            <span className="text-sm text-[#C8A46B] block font-semibold">
+              Disciplines
             </span>
             <ul className="space-y-2.5 text-xs text-[#D4CEBF]">
               <li>
@@ -116,7 +116,7 @@ export default function Footer({
 
           {/* Ecosystem Column */}
           <div className="md:col-span-2 space-y-4">
-            <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#C8A46B] block font-semibold">
+            <span className="text-sm text-[#C8A46B] block font-semibold">
               Navigation
             </span>
             <ul className="space-y-2.5 text-xs text-[#D4CEBF]">
@@ -175,7 +175,7 @@ export default function Footer({
 
           {/* Contact Column */}
           <div className="md:col-span-3 space-y-4">
-            <span className="text-[11px] font-mono uppercase tracking-[0.2em] text-[#C8A46B] block font-semibold">
+            <span className="text-sm text-[#C8A46B] block font-semibold">
               Studio &amp; Leadership
             </span>
             <div className="space-y-2 text-xs text-[#D4CEBF]">

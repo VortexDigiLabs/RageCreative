@@ -51,29 +51,25 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Section Header */}
         <div className="mb-10 md:mb-12">
-          <div className="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.25em] font-semibold text-[#8C6B37] mb-3">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#C8A46B]" />
-            <span>The Five Pillars</span>
-          </div>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-[2.5rem] xl:text-[3rem] font-normal text-[#181818] leading-[1.08] tracking-[-0.02em] mb-4">
             Everything Your Brand Needs.{" "}
             <span className="italic font-light">One Creative Partner.</span>
           </h2>
-          <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-3xl">
-            From strategic branding and high-calibre content production to custom digital platforms,
-            data-driven marketing and AI-powered creative solutions.
+          <p className="text-base sm:text-lg text-[#66635F] leading-relaxed font-light max-w-[65ch]">
+            From strategic branding and content production to custom digital platforms,
+            data-driven marketing, and AI-powered creative systems.
           </p>
         </div>
 
         {/* Interactive Expandable Services Accordion */}
         <div className="space-y-4">
-          {SERVICES.map((service, index) => {
+          {SERVICES.map((service) => {
             const isExpanded = expandedId === service.id;
             return (
               <div
                 key={service.id}
                 id={`service-card-${service.id}`}
-                className={`transition-all duration-300 rounded-2xl border ${
+                className={`transition-[background-color,border-color,box-shadow] duration-200 rounded-2xl border ${
                   isExpanded
                     ? "bg-white border-[#C8A46B]/60 shadow-lg ring-1 ring-[#C8A46B]/25"
                     : "bg-[#FFFFFF]/70 hover:bg-white border-[#E6E1D8] hover:border-[#D9D3C8]"
@@ -83,41 +79,33 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                 <button
                   type="button"
                   onClick={() => toggleService(service.id)}
-                  className="w-full text-left p-6 sm:p-8 flex items-center justify-between gap-4 cursor-pointer focus:outline-none"
+                  className="w-full text-left p-5 sm:p-7 flex items-center justify-between gap-4 cursor-pointer focus:outline-none"
                   aria-expanded={isExpanded}
                 >
-                  <div className="flex items-center gap-4 sm:gap-8 flex-1 min-w-0">
-                    <span className="font-mono text-xs sm:text-sm text-[#8C877E] tracking-wider w-8">
-                      0{index + 1}
-                    </span>
+                  <div className="flex items-center gap-4 flex-1 min-w-0">
                     <div className="min-w-0">
-                      <div className="flex flex-wrap items-center gap-3">
+                      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                         <h3 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#181818] font-normal tracking-tight">
                           {service.title}
                         </h3>
                         {service.highlightBadge && (
-                          <span className="inline-flex items-center gap-1.5 text-[10px] uppercase tracking-wider font-semibold px-2.5 py-0.5 rounded-full bg-[#EDEAE4] text-[#8C6B37] border border-[#E0DBD2]">
-                            {service.id === "marketing" ? (
-                              <BarChart3 className="w-3 h-3 text-[#C8A46B]" />
-                            ) : service.id === "ai-studio" ? (
-                              <Sparkles className="w-3 h-3 text-[#C8A46B]" />
-                            ) : null}
-                            <span>{service.highlightBadge}</span>
+                          <span className="text-xs font-medium text-[#8C6B37]">
+                            {service.highlightBadge}
                           </span>
                         )}
                       </div>
-                      <p className="hidden sm:block text-xs sm:text-sm text-[#736E67] mt-1 font-light truncate">
+                      <p className="hidden sm:block text-sm text-[#66635F] mt-1 font-light truncate">
                         {service.tagline}
                       </p>
                     </div>
                   </div>
 
                   <div className="flex items-center gap-4 shrink-0">
-                    <span className="hidden md:inline-block text-xs uppercase tracking-wider font-medium text-[#736E67]">
-                      {isExpanded ? "Collapse" : "Explore Pillar"}
+                    <span className="hidden md:inline-block text-xs font-medium text-[#66635F]">
+                      {isExpanded ? "Collapse" : "Explore"}
                     </span>
                     <div
-                      className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors ${
+                      className={`w-9 h-9 rounded-full flex items-center justify-center transition-colors duration-200 ${
                         isExpanded ? "bg-[#181818] text-white" : "bg-[#EDEAE4] text-[#181818]"
                       }`}
                     >
@@ -211,31 +199,24 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                         {service.description}
                       </p>
 
-                      {/* Sub-services pills */}
+                      {/* Sub-services list (clean editorial metadata, no pill clutter) */}
                       <div>
-                        <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#181818] block mb-2.5">
-                          Specialisations &amp; Formats
+                        <span className="text-sm font-semibold text-[#181818] block mb-2">
+                          Specialisations &amp; formats
                         </span>
-                        <div className="flex flex-wrap gap-2">
-                          {service.subservices.map((sub) => (
-                            <span
-                              key={sub}
-                              className="text-xs font-medium px-3 py-1.5 rounded-full bg-[#EDEAE4] text-[#181818] border border-[#E0DBD2]"
-                            >
-                              {sub}
-                            </span>
-                          ))}
-                        </div>
+                        <p className="text-sm text-[#66635F] font-light leading-relaxed">
+                          {service.subservices.join(" · ")}
+                        </p>
                       </div>
 
                       {/* Deliverables List */}
                       <div>
-                        <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#181818] block mb-2.5">
-                          Key Deliverables
+                        <span className="text-sm font-semibold text-[#181818] block mb-2.5">
+                          Key deliverables
                         </span>
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                           {service.deliverables.map((item) => (
-                            <div key={item} className="flex items-center gap-2 text-xs text-[#66635F]">
+                            <div key={item} className="flex items-center gap-2 text-sm text-[#66635F] font-light">
                               <CheckCircle2 className="w-3.5 h-3.5 text-[#C8A46B] shrink-0" />
                               <span>{item}</span>
                             </div>
