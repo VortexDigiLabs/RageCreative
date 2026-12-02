@@ -7,6 +7,7 @@ export interface ServiceItem {
   subservices: string[];
   image: string;
   video?: string;
+  videoStartTime?: number;
   deliverables: string[];
   highlight: string;
   ctaText?: string;
@@ -92,8 +93,9 @@ export const SERVICES: ServiceItem[] = [
       "Language & Tone of Voice Guidelines",
       "Luxury Print & Packaging Architecture",
     ],
-    image: "/images/Untitled_design_kxtrta.webp",
-    video: "/images/Untitled_design_kxtrta_opt.mp4",
+    image: "https://res.cloudinary.com/ddfuc0ktg/video/upload/so_1.5,q_auto/v1790784706/Untitled_design_kxtrta.jpg",
+    video: "https://res.cloudinary.com/ddfuc0ktg/video/upload/v1790784706/Untitled_design_kxtrta.mp4#t=1.5",
+    videoStartTime: 1.5,
     deliverables: [
       "Vector Master Asset Kit",
       "Brand Pack Composition (Tokens & Guidelines)",

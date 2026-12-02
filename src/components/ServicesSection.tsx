@@ -10,6 +10,7 @@ interface ActiveLightboxImage {
   url: string;
   title: string;
   video?: string;
+  videoStartTime?: number;
   highlight?: string;
   serviceId?: string;
 }
@@ -138,6 +139,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                           url: service.image,
                           title: service.title,
                           video: service.video,
+                          videoStartTime: service.videoStartTime,
                           highlight: service.highlight,
                           serviceId: service.id,
                         })
@@ -149,6 +151,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                             url: service.image,
                             title: service.title,
                             video: service.video,
+                            videoStartTime: service.videoStartTime,
                             highlight: service.highlight,
                             serviceId: service.id,
                           });
@@ -161,9 +164,20 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                           src={service.video}
                           poster={service.image}
                           autoPlay
-                          loop
+                          loop={!service.videoStartTime}
                           muted
                           playsInline
+                          onLoadedMetadata={(e) => {
+                            if (service.videoStartTime) {
+                              e.currentTarget.currentTime = service.videoStartTime;
+                            }
+                          }}
+                          onEnded={(e) => {
+                            if (service.videoStartTime) {
+                              e.currentTarget.currentTime = service.videoStartTime;
+                              e.currentTarget.play().catch(() => {});
+                            }
+                          }}
                           className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                         />
                       ) : (
@@ -295,8 +309,19 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                 poster={lightboxImage.url}
                 controls
                 autoPlay
-                loop
+                loop={!lightboxImage.videoStartTime}
                 playsInline
+                onLoadedMetadata={(e) => {
+                  if (lightboxImage.videoStartTime) {
+                    e.currentTarget.currentTime = lightboxImage.videoStartTime;
+                  }
+                }}
+                onEnded={(e) => {
+                  if (lightboxImage.videoStartTime) {
+                    e.currentTarget.currentTime = lightboxImage.videoStartTime;
+                    e.currentTarget.play().catch(() => {});
+                  }
+                }}
                 className="max-h-[78vh] max-w-[92vw] md:max-w-4xl w-auto h-auto object-contain rounded-xl md:rounded-2xl border border-white/20 shadow-2xl"
                 onClick={(e) => e.stopPropagation()}
               />
