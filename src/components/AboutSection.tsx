@@ -42,19 +42,19 @@ export default function AboutSection({ onStartProject }: AboutSectionProps) {
       id: "strategy",
       title: "Strategy Before Design",
       subtitle: "Every visual system is rooted in rigorous commercial objectives and positioning.",
-      image: "/images/strategy-before-design.png",
+      image: "/images/strategy-before-design.webp",
     },
     {
       id: "curated-teams",
       title: "Curated Specialist Teams",
       subtitle: "Hand-picked agile creative collective assembled specifically around every client brief.",
-      image: "/images/curated-specialist-teams.png",
+      image: "/images/curated-specialist-teams.webp",
     },
     {
       id: "commercial-momentum",
       title: "Commercial Momentum",
       subtitle: "High-impact creative direction that builds brand authority and drives growth.",
-      image: "/images/creating-commercial-momentum.png",
+      image: "/images/creating-commercial-momentum.webp",
     },
   ];
 
