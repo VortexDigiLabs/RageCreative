@@ -195,7 +195,8 @@ export const SERVICES: ServiceItem[] = [
       "High-Resolution Synthetic Art Direction",
       "Automated Multi-Channel Asset Generation",
     ],
-    image: "https://res.cloudinary.com/ddfuc0ktg/image/upload/q_auto,f_auto/Gemini_Generated_Image_rydfixrydfixrydf_lpabin",
+    image: "https://res.cloudinary.com/ddfuc0ktg/video/upload/so_0.5,q_auto/v1796649561/1102_5_1_oagt9o.jpg",
+    video: "https://res.cloudinary.com/ddfuc0ktg/video/upload/v1796649561/1102_5_1_oagt9o.mp4",
     deliverables: [
       "High-Resolution Synthetic Visual Master Files",
       "Custom Generative Prompt Architecture",

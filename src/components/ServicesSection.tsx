@@ -20,6 +20,8 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
   const [expandedId, setExpandedId] = useState<string>("branding");
   // Lightbox state for popping open the image to full view
   const [lightboxImage, setLightboxImage] = useState<ActiveLightboxImage | null>(null);
+  // Dynamic aspect ratio for AI Studio video so it fits its container without cropping
+  const [aiVideoAspect, setAiVideoAspect] = useState<string>("16 / 9");
 
   const toggleService = (id: string) => {
     setExpandedId((prev) => (prev === id ? "" : id));
@@ -116,8 +118,8 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
 
                 {/* Expanded Detailed Content */}
                 {isExpanded && (
-                  <div className="p-6 sm:p-8 md:p-10 border-t border-[#F0ECE4] grid grid-cols-1 lg:grid-cols-12 gap-8 items-center animate-in fade-in duration-300">
-                    {/* Visual Preview (Craft Signature Image Slot - Click to Pop Open) */}
+                  <div className="p-5 sm:p-6 md:p-7 border-t border-[#F0ECE4] grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-center animate-in fade-in duration-300">
+                    {/* Visual Preview (Craft Signature Media Slot - Click to Pop Open) */}
                     <div
                       role="button"
                       tabIndex={0}
@@ -145,12 +147,19 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                           });
                         }
                       }}
-                      className={`lg:col-span-5 ${
-                        service.id === "marketing"
+                      style={
+                        service.id === "ai-studio"
+                          ? { aspectRatio: aiVideoAspect }
+                          : undefined
+                      }
+                      className={`lg:col-span-5 w-full ${
+                        service.id === "ai-studio"
+                          ? "max-h-[420px] mx-auto"
+                          : service.id === "marketing"
                           ? "aspect-[3/2]"
                           : service.id === "digital" || service.id === "branding"
                           ? "aspect-video"
-                          : "h-[290px] sm:h-[340px] md:h-[360px]"
+                          : "h-[280px] sm:h-[320px] md:h-[340px]"
                       } rounded-2xl overflow-hidden relative border border-[#E6E1D8] bg-[#080808] shadow-sm group cursor-pointer cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-[#C8A46B]`}
                     >
                       {service.video ? (
@@ -165,6 +174,15 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                             if (service.videoStartTime) {
                               e.currentTarget.currentTime = service.videoStartTime;
                             }
+                            if (
+                              service.id === "ai-studio" &&
+                              e.currentTarget.videoWidth &&
+                              e.currentTarget.videoHeight
+                            ) {
+                              setAiVideoAspect(
+                                `${e.currentTarget.videoWidth} / ${e.currentTarget.videoHeight}`
+                              );
+                            }
                           }}
                           onEnded={(e) => {
                             if (service.videoStartTime) {
@@ -172,7 +190,11 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                               e.currentTarget.play().catch(() => {});
                             }
                           }}
-                          className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                          className={`w-full h-full ${
+                            service.id === "ai-studio"
+                              ? "object-contain"
+                              : "object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                          }`}
                         />
                       ) : (
                         <img
@@ -194,7 +216,7 @@ export default function ServicesSection({ onSelectService }: ServicesSectionProp
                     </div>
 
                     {/* Explanations, subservices, and deliverables */}
-                    <div className="lg:col-span-7 flex flex-col justify-between space-y-6">
+                    <div className="lg:col-span-7 flex flex-col justify-between space-y-4">
                       <p className="text-sm sm:text-base text-[#3A3836] leading-relaxed font-light">
                         {service.description}
                       </p>
